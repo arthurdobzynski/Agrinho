@@ -1,0 +1,848 @@
+Analisando a estrutura atual dos arquivos `index.html` e `style.css` que estruturamos, o código já está semanticamente correto e sem erros de sintaxe. No entanto, para alcançar um nível **corporativo, hiper-realista e de alto padrão (estilo multinacionais do agronegócio)**, podemos fazer refinamentos estéticos profundos.
+
+As principais melhorias aplicadas abaixo focam em **microinterações, tipografia imponente, efeitos de vidro (Glassmorphism), sombras realistas e layouts assimétricos**.
+
+---
+
+### 📄 1. Código HTML Atualizado (`index.html`)
+
+Adicionei a biblioteca de ícones **Font Awesome** para substituir os emojis por ícones vetoriais modernos e profissionais, além de ajustar as classes para novos efeitos de sombreamento.
+
+```html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agro Forte e Sustentável | Inovação e Performance Global</title>
+    <link rel="stylesheet" href="style.css"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">
+                <span class="logo-icon"><i class="fa-solid fa-seedling"></i></span> AGRO<b>FORTE</b>
+            </div>
+            <ul>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#sustentabilidade">Sustentabilidade</a></li>
+                <li><a href="#tecnologia">Tecnologia</a></li>
+                <li><a href="#contato" class="nav-btn">Fale Conosco</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="carousel-container">
+        <div class="carousel-slides">
+            <div class="slide active">
+                <img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=1920&q=80" alt="Tecnologia de precisão no campo">
+                <div class="carousel-caption">
+                    <span class="badge">Agricultura 5.0</span>
+                    <h1>Inovação que Alimenta o Futuro</h1>
+                    <p>Maximizando a performance produtiva através de inteligência de dados, telemetria avançada e respeito ao ecossistema.</p>
+                    <a href="#tecnologia" class="btn-primary">Descobrir Soluções <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad451?auto=format&fit=crop&w=1920&q=80" alt="Sustentabilidade no agronegócio">
+                <div class="carousel-caption">
+                    <span class="badge">ESG & Sustentabilidade</span>
+                    <h1>Produtividade de Alto Impacto</h1>
+                    <p>Práticas conscientes que regeneram o solo, preservam recursos hídricos e garantem a segurança alimentar global.</p>
+                    <a href="#sustentabilidade" class="btn-primary">Nossos Pilares <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <button class="carousel-btn prev" id="prevBtn"><i class="fa-solid fa-chevron-left"></i></button>
+        <button class="carousel-btn next" id="nextBtn"><i class="fa-solid fa-chevron-right"></i></button>
+
+        <div class="carousel-dots">
+            <span class="dot active" data-index="0"></span>
+            <span class="dot" data-index="1"></span>
+        </div>
+    </section>
+
+    <section id="sobre" class="section-container">
+        <div class="sobre-grid">
+            <div class="sobre-text">
+                <span class="section-tag">Quem Somos</span>
+                <h2 class="section-title">Liderando a Próxima Geração do Agronegócio</h2>
+                <p>
+                    A convergência entre alta produtividade e preservação ambiental não é mais uma escolha, é o padrão operacional do futuro. Desenvolvemos estratégias integradas que otimizam cada hectare, transformando dados do campo em decisões inteligentes, rentáveis e ecologicamente seguras.
+                </p>
+            </div>
+            <div class="sobre-img-wrapper">
+                <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=800&q=80" alt="Operação tecnológica de campo">
+                <div class="floating-experience">
+                    <h3>+15</h3>
+                    <p>Anos de Inovação</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="sustentabilidade" class="section-container light-bg">
+        <div class="container-inner">
+            <span class="section-tag center">Responsabilidade</span>
+            <h2 class="section-title center">Compromisso com Ecossistemas</h2>
+            <div class="cards-grid">
+                
+                <div class="card">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=600&q=80" alt="Conservação do solo">
+                    </div>
+                    <div class="card-content">
+                        <div class="card-icon"><i class="fa-solid fa-seedling"></i></div>
+                        <h3>Conservação do Solo</h3>
+                        <p>Técnicas avançadas de plantio direto e rotação de culturas que regeneram microrganismos e eliminam a erosão.</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1563514223741-21b455feafe6?auto=format&fit=crop&w=600&q=80" alt="Gestão hídrica eficiente">
+                    </div>
+                    <div class="card-content">
+                        <div class="card-icon"><i class="fa-solid fa-droplet"></i></div>
+                        <h3>Gestão da Água</h3>
+                        <p>Sistemas de gotejamento subterrâneo e sensores de umidade que reduzem o consumo hídrico em até 40%.</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=600&q=80" alt="Matriz energética renovável">
+                    </div>
+                    <div class="card-content">
+                        <div class="card-icon"><i class="fa-solid fa-solar-panel"></i></div>
+                        <h3>Energia Renovável</h3>
+                        <p>Autossuficiência operacional através de matrizes fotovoltaicas distribuídas e reaproveitamento de biomassa.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="tecnologia" class="section-container">
+        <span class="section-tag center">Tecnologia</span>
+        <h2 class="section-title center">Engenharia de Dados Campo Adentro</h2>
+        <div class="cards-grid">
+            
+            <div class="card">
+                <div class="card-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1527977966376-1c8408f9f108?auto=format&fit=crop&w=600&q=80" alt="Maquinários guiados por GPS">
+                </div>
+                <div class="card-content">
+                    <div class="card-icon"><i class="fa-solid fa-tractor"></i></div>
+                    <h3>Agricultura de Precisão</h3>
+                    <p>Telemetria em tempo real, aplicação de insumos à taxa variável e geoprocessamento por satélite.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=600&q=80" alt="Inteligência artificial e drones">
+                </div>
+                <div class="card-content">
+                    <div class="card-icon"><i class="fa-solid fa-drone"></i></div>
+                    <h3>Análise de Imagens (Drones)</h3>
+                    <p>Mapeamento térmico e multiespectral para identificação precoce de anomalias foliares e pragas.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=600&q=80" alt="Dashboards de automação rural">
+                </div>
+                <div class="card-content">
+                    <div class="card-icon"><i class="fa-solid fa-network-wired"></i></div>
+                    <h3>Automação & IA</h3>
+                    <p>Algoritmos preditivos de colheita que cruzam dados climáticos históricos para mitigar riscos de mercado.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="numbers-section">
+        <div class="number-box">
+            <div class="num-wrapper"><h2>100</h2><span class="plus">%</span></div>
+            <p>Conformidade Socioambiental</p>
+        </div>
+        <div class="number-box">
+            <div class="num-wrapper"><h2>50</h2><span class="plus">%</span></div>
+            <p>Eficiência em Desperdício</p>
+        </div>
+        <div class="number-box">
+            <div class="num-wrapper"><h2>24</h2><span class="plus">/7</span></div>
+            <p>Monitoramento Analítico Ativo</p>
+        </div>
+    </section>
+
+    <section id="contato" class="contact-section">
+        <div class="contact-wrapper">
+            <span class="section-tag center">Conexão</span>
+            <h2 class="section-title center">Vamos Cultivar Parcerias</h2>
+            <p class="contact-subtitle">Fale com a nossa equipe corporativa para soluções personalizadas de larga escala.</p>
+            
+            <form class="contact-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Nome Completo</label>
+                        <input type="text" id="name" placeholder="Ex: Roberto Silva" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">E-mail Corporativo</label>
+                        <input type="email" id="email" placeholder="nome@empresa.com" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="message">Mensagem</label>
+                    <textarea id="message" rows="5" placeholder="Descreva brevemente o escopo do seu projeto ou dúvida..." required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Enviar Solicitação <i class="fa-solid fa-paper-plane"></i></button>
+            </form>
+
+            <div class="contact-info">
+                <p><i class="fa-regular fa-envelope"></i> contato@agroforte.com.br</p>
+                <p><i class="fa-solid fa-phone"></i> +55 (00) 0000-0000</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 Agro Forte e Sustentável. Todos os direitos reservados. Engenharia de sistemas focada no campo.</p>
+        </div>
+    </footer>
+
+    <script>
+        const slides = document.querySelectorAll('.slide');
+        const dots = document.querySelectorAll('.dot');
+        const prevBtn = document.getElementById('prevBtn');
+        const nextBtn = document.getElementById('nextBtn');
+        let currentSlide = 0;
+        let slideInterval;
+
+        function showSlide(index) {
+            slides.forEach(slide => slide.classList.remove('active'));
+            dots.forEach(dot => dot.classList.remove('active'));
+            
+            if(index >= slides.length) currentSlide = 0;
+            else if(index < 0) currentSlide = slides.length - 1;
+            else currentSlide = index;
+
+            slides[currentSlide].classList.add('active');
+            dots[currentSlide].classList.add('active');
+        }
+
+        function startAutoplay() {
+            stopAutoplay();
+            slideInterval = setInterval(() => showSlide(currentSlide + 1), 7000);
+        }
+
+        function stopAutoplay() {
+            clearInterval(slideInterval);
+        }
+
+        nextBtn.addEventListener('click', () => { showSlide(currentSlide + 1); startAutoplay(); });
+        prevBtn.addEventListener('click', () => { showSlide(currentSlide - 1); startAutoplay(); });
+        
+        dots.forEach(dot => {
+            dot.addEventListener('click', (e) => {
+                const index = parseInt(e.target.getAttribute('data-index'));
+                showSlide(index);
+                startAutoplay();
+            });
+        });
+
+        // Inicialização
+        startAutoplay();
+    </script>
+</body>
+</html>
+
+```
+
+---
+
+### 🎨 2. Código CSS Avançado (`style.css`)
+
+Este arquivo aplica fontes limpas (`Inter` ou similares nativas), remove as decorações antigas e insere os gradientes e o efeito de profundidade dinâmica nas fotos.
+
+```css
+/* ==========================================================================
+   CONFIGURAÇÕES GERAIS E PREMIUM RESET
+   ========================================================================== */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #ffffff;
+    color: #1a251c;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Identidade Visual de Seções */
+.section-tag {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #388e3c;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+.section-tag.center { text-align: center; }
+
+.section-title {
+    font-size: 2.5rem;
+    color: #0b2911;
+    margin-bottom: 35px;
+    font-weight: 800;
+    line-height: 1.25;
+    letter-spacing: -0.5px;
+}
+.section-title.center { text-align: center; max-width: 700px; margin-left: auto; margin-right: auto; }
+
+.section-container {
+    padding: 120px 24px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.light-bg {
+    background-color: #f7faf8;
+    max-width: 100%;
+}
+.container-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* ==========================================================================
+   HEADER COM EFEITO BLUR (GLASSMORPHISM)
+   ========================================================================== */
+header {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.02);
+    border-bottom: 1px solid rgba(0,0,0,0.04);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 18px 24px;
+}
+
+.logo {
+    color: #0b2911;
+    font-weight: 500;
+    font-size: 1.3rem;
+    letter-spacing: 0.5px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.logo-icon { color: #2e7d32; font-size: 1.4rem; }
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 35px;
+    align-items: center;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #3d4a3e;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #2e7d32;
+}
+
+/* Botão de Destaque no Menu */
+.nav-btn {
+    background-color: #0b2911;
+    color: #ffffff !important;
+    padding: 10px 20px;
+    border-radius: 6px;
+    transition: background-color 0.3s, transform 0.2s !important;
+}
+.nav-btn:hover {
+    background-color: #1b5e20;
+    transform: translateY(-1px);
+}
+
+/* ==========================================================================
+   CARROSSEL CINEMATOGRÁFICO (EFEITO INTERATIVO REALISTA)
+   ========================================================================== */
+.carousel-container {
+    position: relative;
+    width: 100%;
+    height: 90vh;
+    background-color: #051207;
+    overflow: hidden;
+}
+
+.slide {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 1.2s cubic-bezier(0.4, 0, 0.2, 1);
+    z-index: 1;
+}
+
+.slide.active {
+    opacity: 1;
+    z-index: 2;
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(50%) contrast(105%);
+    transition: transform 7s ease-out; /* Zoom contínuo ultra realista */
+    transform: scale(1);
+}
+
+.slide.active img {
+    transform: scale(1.08); /* Efeito Ken Burns sutil */
+}
+
+/* Legendas Flutuantes Alinhadas */
+.carousel-caption {
+    position: absolute;
+    bottom: 22%;
+    left: 8%;
+    max-width: 750px;
+    color: #ffffff;
+    z-index: 3;
+}
+
+.badge {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(5px);
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+.carousel-caption h1 {
+    font-size: 4rem;
+    font-weight: 800;
+    line-height: 1.15;
+    margin-bottom: 24px;
+    letter-spacing: -1px;
+}
+
+.carousel-caption p {
+    font-size: 1.3rem;
+    margin-bottom: 40px;
+    opacity: 0.85;
+    line-height: 1.6;
+    font-weight: 400;
+}
+
+/* Botões de Ação Principais */
+.btn-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #388e3c;
+    color: #ffffff;
+    padding: 16px 36px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 700;
+    font-size: 0.95rem;
+    box-shadow: 0 4px 15px rgba(56, 142, 60, 0.3);
+    transition: background 0.3s, transform 0.2s, box-shadow 0.3s;
+}
+.btn-primary:hover {
+    background-color: #2e7d32;
+    box-shadow: 0 6px 20px rgba(56, 142, 60, 0.4);
+    transform: translateY(-2px);
+}
+
+/* Setas Clean do Carrossel */
+.carousel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    color: white;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    cursor: pointer;
+    z-index: 10;
+    backdrop-filter: blur(4px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.1rem;
+    transition: background 0.3s, border-color 0.3s;
+}
+.carousel-btn:hover { background: #388e3c; border-color: #388e3c; }
+.prev { left: 40px; }
+.next { right: 40px; }
+
+/* Linhas Indicadoras Progressivas (Dots) */
+.carousel-dots {
+    position: absolute;
+    bottom: 40px;
+    left: 8%;
+    display: flex;
+    gap: 10px;
+    z-index: 10;
+}
+
+.dot {
+    width: 45px;
+    height: 4px;
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 2px;
+    cursor: pointer;
+    transition: background 0.4s;
+}
+.dot.active {
+    background: #388e3c;
+}
+
+/* ==========================================================================
+   LAYOUT SOBRE E GRIDS ASSIMÉTRICOS
+   ========================================================================== */
+.sobre-grid {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 70px;
+    align-items: center;
+}
+
+.sobre-text p {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    color: #526255;
+}
+
+.sobre-img-wrapper {
+    position: relative;
+    border-radius: 12px;
+    overflow: visible; /* Permite caixa flutuante saltar para fora */
+}
+
+.sobre-img-wrapper img {
+    width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.06);
+    transition: transform 0.7s cubic-bezier(0.25, 1, 0.5, 1);
+}
+.sobre-img-wrapper:hover img {
+    transform: scale(1.03); /* Efeito Zoom na Imagem do Sobre */
+}
+
+/* Card flutuante de dados em cima da foto */
+.floating-experience {
+    position: absolute;
+    bottom: -25px;
+    left: -25px;
+    background: #0b2911;
+    color: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 15px 30px rgba(11, 41, 17, 0.2);
+    text-align: center;
+}
+.floating-experience h3 { font-size: 2.2rem; font-weight: 800; color: #4caf50; }
+.floating-experience p { font-size: 0.85rem; text-transform: uppercase; letter-spacing: 1px; opacity: 0.8; }
+
+/* ==========================================================================
+   CARDS PREMIUM COM DUPLO EFEITO DE ZOOM
+   ========================================================================== */
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+    gap: 35px;
+}
+
+.card {
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.02);
+    border: 1px solid #eef2ef;
+    transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1), box-shadow 0.4s;
+}
+
+.card-img-wrapper {
+    width: 100%;
+    height: 250px;
+    overflow: hidden;
+}
+
+.card-img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.7s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.card-content {
+    padding: 30px;
+    position: relative;
+}
+
+.card-icon {
+    width: 50px;
+    height: 50px;
+    background-color: #f0f7f1;
+    color: #2e7d32;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+    transition: background 0.3s, color 0.3s;
+}
+
+.card h3 {
+    font-size: 1.4rem;
+    color: #0b2911;
+    margin-bottom: 12px;
+    font-weight: 700;
+}
+
+.card p {
+    color: #526255;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+/* Eventos Hover nos Cards (Efeito Realista de Elevação) */
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(11, 41, 17, 0.06);
+}
+
+.card:hover .card-img-wrapper img {
+    transform: scale(1.08); /* Efeito Zoom na Imagem interna do Card */
+}
+
+.card:hover .card-icon {
+    background-color: #2e7d32;
+    color: #ffffff;
+}
+
+/* ==========================================================================
+   SEÇÃO METRICAS / NÚMEROS CORPORATIVOS
+   ========================================================================== */
+.numbers-section {
+    background-color: #0b2911;
+    color: white;
+    padding: 100px 24px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 50px;
+    text-align: center;
+}
+
+.num-wrapper {
+    display: inline-flex;
+    align-items: baseline;
+    justify-content: center;
+}
+
+.number-box h2 {
+    font-size: 4.5rem;
+    font-weight: 800;
+    letter-spacing: -2px;
+    color: #ffffff;
+}
+
+.number-box .plus {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #4caf50;
+    margin-left: 2px;
+}
+
+.number-box p {
+    font-size: 1.1rem;
+    opacity: 0.75;
+    margin-top: 10px;
+    font-weight: 500;
+}
+
+/* ==========================================================================
+   FORMULÁRIO DE CAPTAÇÃO INDUSTRIAL (CONTATO)
+   ========================================================================== */
+.contact-section {
+    padding: 120px 24px;
+    background-color: #ffffff;
+}
+
+.contact-wrapper {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.contact-subtitle {
+    text-align: center;
+    color: #526255;
+    margin-bottom: 50px;
+    font-size: 1.15rem;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.form-group label {
+    font-weight: 600;
+    color: #0b2911;
+    font-size: 0.9rem;
+}
+
+.form-group input, 
+.form-group textarea {
+    width: 100%;
+    padding: 16px;
+    border: 1px solid #dbe3dd;
+    border-radius: 6px;
+    font-size: 1rem;
+    background-color: #f9fbf9;
+    color: #1a251c;
+    transition: all 0.3s;
+}
+
+.form-group input:focus, 
+.form-group textarea:focus {
+    outline: none;
+    border-color: #2e7d32;
+    background-color: #ffffff;
+    box-shadow: 0 0 0 4px rgba(46, 125, 50, 0.08);
+}
+
+.submit-btn {
+    background-color: #2e7d32;
+    color: white;
+    border: none;
+    padding: 18px;
+    font-size: 1.05rem;
+    font-weight: 700;
+    border-radius: 6px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    box-shadow: 0 4px 15px rgba(46, 125, 50, 0.2);
+    transition: background 0.3s, transform 0.2s;
+}
+.submit-btn:hover {
+    background-color: #0b2911;
+    transform: translateY(-1px);
+}
+
+.contact-info {
+    margin-top: 60px;
+    border-top: 1px solid #eef2ef;
+    padding-top: 40px;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    color: #526255;
+    font-weight: 600;
+}
+.contact-info i { color: #2e7d32; margin-right: 6px; }
+
+/* ==========================================================================
+   RODAPÉ MINIMALISTA
+   ========================================================================== */
+footer {
+    background-color: #051207;
+    color: #728476;
+    text-align: center;
+    padding: 40px 24px;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+/* ==========================================================================
+   RESPONSIVIDADE INTELIGENTE
+   ========================================================================== */
+@media (max-width: 960px) {
+    .carousel-container { height: 75vh; }
+    .carousel-caption h1 { font-size: 2.8rem; }
+    .carousel-caption p { font-size: 1.15rem; }
+    .sobre-grid { grid-template-columns: 1fr; gap: 50px; }
+    .floating-experience { left: 20px; bottom: -20px; }
+    .form-row { grid-template-columns: 1fr; gap: 24px; }
+    .contact-info { flex-direction: column; align-items: center; gap: 15px; }
+    .prev { left: 15px; }
+    .next { right: 15px; }
+}
+
+@media (max-width: 640px) {
+    nav { flex-direction: column; gap: 20px; padding: 20px 15px; }
+    nav ul { gap: 20px; width: 100%; justify-content: center; }
+    .section-title { font-size: 2rem; }
+    .carousel-caption { left: 5%; right: 5%; bottom: 15%; text-align: center; }
+    .carousel-dots { left: 50%; transform: translateX(-50%); }
+    .carousel-btn { display: none; } /* Oculta setas no mobile para focar em gestos */
+}
+
+```
